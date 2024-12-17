@@ -1,1 +1,1 @@
-Welcome to the ccdi-federation-api-aggregation wiki!
+Welcome to the CCDI Data Federation Resource Wiki!

@@ -2,7 +2,7 @@
 
 **Formal Name: `caDSR CDE 6343385 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=6343385%20and%20ver_nr=1))
 
-This metadata element is defined by the caDSR as "Sex of the subject as determined by the investigator." In particular, this field does not dictate the time period: whether it represents sex at birth, sex at sample collection, or any other determined time point. Further, the descriptions for F and M suggest that this term can represent either biological sex, cultural gender roles, or both. Thus, this field cannot be assumed to strictly represent biological sex.
+This metadata element is defined by the caDSR as "Sex of the subject as determined by the investigator." In particular, this field does not dictate the time period: whether it represents sex at birth, sex at sample collection, or any other determined time point. Further, the descriptions for F and M suggest that this term can represent biological sex distinctions.
 
 | Permissible Value | Description | VM Long Name | VM Public ID | Concept Code | Begin Date |
 |:-- | -- | -- | -- | -- | -- |

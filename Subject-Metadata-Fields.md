@@ -7,8 +7,8 @@ This metadata element is defined by the caDSR as "Sex of the subject as determin
 | Permissible Value | Description | VM Long Name | VM Public ID | Concept Code | Begin Date |
 |:-- | -- | -- | -- | -- | -- |
 | `U` | Not known, not observed, not recorded, or refused. | Unknown | 5682944 | C17998 | 06/27/2018 |
-| `F` | A person who belongs to the sex that normally produces ova. The term is used to indicate biological sex distinctions, or cultural gender role distinctions, or both. | Female | 2567172 | C16576 | 06/27/2018 |
-| `M` | A person who belongs to the sex that normally produces sperm. The term is used to indicate biological sex distinctions, cultural gender role distinctions, or both. | Male | 2567171 | C20197 | 06/27/2018 |
+| `F` | A person who belongs to the sex that normally produces ova. The term is used to indicate biological sex distinctions. | Female | 2567172 | C16576 | 06/27/2018 |
+| `M` | A person who belongs to the sex that normally produces sperm. The term is used to indicate biological sex distinctions. | Male | 2567171 | C20197 | 06/27/2018 |
 | `UNDIFFERENTIATED` | A person (one of unisexual specimens) who is born with genitalia and/or secondary sexual characteristics of indeterminate sex, or which combine features of both sexes. | Intersex | 2575558 | C45908 | 06/27/2018 |
 
 ### **`race`**
